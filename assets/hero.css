@@ -7,7 +7,7 @@
 footer .brand-logo{width:180px}
 .hero{position:relative;isolation:isolate;container-type:inline-size;width:min(1180px,calc(100% - 96px));aspect-ratio:5/3;max-height:none;min-height:0;margin:0 auto;padding:0;overflow:hidden;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--ink)}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-3}
-.hero-shade{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse 46% 37% at 50% 65%,#f7f8f1ed 0%,#f7f8f1d9 43%,#f7f8f18c 70%,#f7f8f100 100%)}
+.hero-shade{position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse 46% 44% at 50% 61%,#f7f8f1ed 0%,#f7f8f1d9 43%,#f7f8f18c 70%,#f7f8f100 100%)}
 .hero-content{position:absolute;inset:auto 0 10%;display:flex;flex-direction:column;align-items:center;padding:0 5%;color:#133f43}
 .hero h1{margin:0;max-width:none;width:100%}
 .hero .worldflow-word{display:block;width:fit-content;margin-inline:auto;font-family:'WorldFlow Rounded','Arial Rounded MT Bold',Arial,sans-serif;font-size:7.36cqw;font-style:normal;font-weight:700;line-height:1.12;letter-spacing:-.025em;color:#168fa4;text-shadow:none}
@@ -59,3 +59,23 @@ footer .brand-logo{width:180px}
 .hero .author-row a:hover,.hero .author-row a:focus-visible{text-decoration:underline}
 .hero .author-notes{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.2em;margin:.3em 0 0;font-size:.85em;font-weight:400}
 .hero .author-notes>span{white-space:nowrap}
+
+/* Conference line between the paper title and byline. */
+.hero-venue {
+  color:#922e3d;
+  font:bold clamp(20px,2.4cqw,29px)/1.1 Georgia,'Times New Roman',serif;
+  margin:clamp(9px,1cqw,12px) 0 0;
+}
+.hero-venue strong {font-weight:700;letter-spacing:.015em}
+.hero-venue span {font-style:italic;font-weight:500}
+.hero-venue + .authors {margin-top:clamp(9px,.9cqw,11px)}
+@media(max-width:800px) {
+  .hero {aspect-ratio:auto;display:grid;align-items:center;padding-block:48px 32px}
+  .hero-content {position:relative;inset:auto}
+  .hero-subtitle {text-wrap:balance}
+  .hero-shade {background:radial-gradient(ellipse 83% 62% at 50% 53%,#f7f8f1f0 0%,#f7f8f1df 44%,#f7f8f178 76%,transparent 100%)}
+}
+@media(max-width:440px) {
+  .hero .cta-row {display:grid;grid-template-columns:repeat(2,88px)}
+  .hero .author-row {max-width:24em;margin-inline:auto}
+}
