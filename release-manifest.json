@@ -1,7 +1,7 @@
 {
   "entry": "index.html",
   "file_count": 994,
-  "bytes": 138626743,
+  "bytes": 138626744,
   "files": [
     {
       "path": ".nojekyll",
@@ -85,8 +85,8 @@
     },
     {
       "path": "assets/main.js",
-      "bytes": 1233,
-      "sha256": "4d87a8fa473fb13f5625d2ceb656bc9c26e6dcc6a9376b8dc696277f5490280f"
+      "bytes": 1232,
+      "sha256": "34b16399d9c43796a83f524e1b65370252c10576402918dd0a19d45d49b9b0ed"
     },
     {
       "path": "assets/motivation.css",
@@ -4970,8 +4970,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 197949,
-      "sha256": "a129fd9dc6b8b841a7950294b150e8937dc61eeecc9295889a4150fd1876f8c2"
+      "bytes": 197951,
+      "sha256": "7f6176fae97f93dd38c1f4bd2fd3bf8db5a530c6961d073b4ccca18d8e12835e"
     }
   ]
 }
