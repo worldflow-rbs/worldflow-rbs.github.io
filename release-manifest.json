@@ -1,7 +1,7 @@
 {
   "entry": "index.html",
   "file_count": 994,
-  "bytes": 138625812,
+  "bytes": 138626743,
   "files": [
     {
       "path": ".nojekyll",
@@ -70,8 +70,8 @@
     },
     {
       "path": "assets/hero.css",
-      "bytes": 6400,
-      "sha256": "e87b503a962694d0cbe0316f3ee55f3d8deddbb6060f8fe240aad90f876dcdfa"
+      "bytes": 7248,
+      "sha256": "120d9a912b828d41f99e7105eff61a31596ffe9225936d736a4e0e498f971410"
     },
     {
       "path": "assets/huggingface-logo.svg",
@@ -85,8 +85,8 @@
     },
     {
       "path": "assets/main.js",
-      "bytes": 1230,
-      "sha256": "2bc0732e6ae347dc100e974d63f5afea007703cfa9060ca790f5b2b2e36572fc"
+      "bytes": 1233,
+      "sha256": "4d87a8fa473fb13f5625d2ceb656bc9c26e6dcc6a9376b8dc696277f5490280f"
     },
     {
       "path": "assets/motivation.css",
@@ -4970,8 +4970,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 197869,
-      "sha256": "0a84a1b301c1f4b64461cf4e8d24878cdff66852c8474a3cf95127be2bf19c71"
+      "bytes": 197949,
+      "sha256": "a129fd9dc6b8b841a7950294b150e8937dc61eeecc9295889a4150fd1876f8c2"
     }
   ]
 }
