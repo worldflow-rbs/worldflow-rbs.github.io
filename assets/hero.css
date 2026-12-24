@@ -76,6 +76,14 @@ footer .brand-logo{width:180px}
   .hero-shade {background:radial-gradient(ellipse 83% 62% at 50% 53%,#f7f8f1f0 0%,#f7f8f1df 44%,#f7f8f178 76%,transparent 100%)}
 }
 @media(max-width:440px) {
-  .hero .cta-row {display:grid;grid-template-columns:repeat(2,88px)}
   .hero .author-row {max-width:24em;margin-inline:auto}
+}
+
+@media(max-width:540px) {
+  .hero .cta-row {max-width:306px;justify-content:center}
+  .hero .cta-button {padding-inline:8px}
+}
+@media(max-width:355px) {
+  .hero .cta-row {gap:6px}
+  .hero .cta-button {min-width:68px;padding-inline:6px}
 }
